@@ -16,7 +16,7 @@ The collection names files by number. The files are not committed (see
 | `2.MOV` | 28 Oct 2025 01:15 | 69.7 MB | k1hq (was `kirk1.mov`) | iPhone 15 Pro camera original, HEVC 1920×1080 rotated to portrait, 59.94 fps, 2204 frames, 36.8 s. QuickTime tags: created 2025-09-10 12:23:19 MDT, location +40.2775 −111.7138 (the UVU campus), iOS 18.6.2. |
 | `2.mp4` | 28 Oct 2025 01:23 | 3.5 MB | k1 (was `kirk1.mp4`) | 270×480 H.264 transcode of `2.MOV`, same 2204 frames and audio. Too small for any claim about a hand. |
 | `16.mp4` | 29 Sep 2025 02:52 | 1.9 MB | k2 (was `kirk2.mp4`) | 720×1280 H.264 copy, nominal 30 fps but variable (first frame held 204 ms), 299 frames, 10.2 s, container created 2025-09-20. A re-encoded download. |
-| `7.mp4` | 11 Sep 2025 07:45 | 45.7 MB | k3 (was `kirk3.mp4`) | 1920×1080 H.264, 29.97 fps, 1176 frames, 39.2 s. Container written by a mobile video editor (`TEEditor` tag) at 2025-09-10 18:46:46 UTC, 23 minutes after the shot. An export, not a camera original. |
+| `7.mp4` | 11 Sep 2025 07:45 | 45.7 MB | k3 (was `kirk3.mp4`) | 1920×1080 HEVC, 29.97 fps, 1176 frames, 39.2 s. Container written by a mobile video editor (`TEEditor` tag) at 2025-09-10 18:46:46 UTC, 23 minutes after the shot. An export, not a camera original. |
 
 The aliases `kirk1`, `kirk2`, `kirk3` are how the files were first named when
 this study began; the pages use the archive names.

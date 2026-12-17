@@ -1,0 +1,186 @@
+[
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "1.mp4",
+    "archive_sha1": "73d0ef97e10dbd49f065fad18e99bc75c3a5a7b1",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "11.mp4",
+    "archive_sha1": "de30f2006bbff3658bbc1e400f73d135a5287c72",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "12.mp4",
+    "archive_sha1": "745490cd1f3dd01cef6378bd3e46d47618075ca5",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "17.mp4",
+    "archive_sha1": "5bb30390e77bdae0210a69dc4d83c1b0f4ee284d",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "4.mp4",
+    "archive_sha1": "b6c5711fee2cfb300dd6e3a4993cefa3f6a504ee",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "9 (not visible).mp4",
+    "archive_sha1": "dcc412988a9919cef51cfd17c2f8632c8a942c99",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "after1.mp4",
+    "archive_sha1": "0052db52fe9b1fe4c71b0b9ee149bc69ac789fde",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "after2.mp4",
+    "archive_sha1": "8c59ac0f0886759443dc8add22eadc94ecd842fc",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "after3.mp4",
+    "archive_sha1": "07bc0a1718ad9eb0ef9709e002db18ec3b7818e2",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "after4.mp4",
+    "archive_sha1": "b844a4495a3f0f7670577ddc814e5e41ea6a6d83",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "after5.mp4",
+    "archive_sha1": "79c59fad11945f6ea0618fddf6325b7ee831c654",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/kirkshooting",
+    "filename": "afternongraphic8.mp4",
+    "archive_sha1": "a6292651f052e7112ac50c5e3ee5a392ecffe7e4",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/y10B2GUMiD0",
+    "filename": "Raw Footage of Charlie Kirk TPUSA Shooting at Utah Valley University.mp4",
+    "archive_sha1": "d1ad4f1a30327743805a4ff42c246763c8366d43",
+    "use": "canopy · extract only · 1340–1650 s",
+    "local": "further/long1340.mp4",
+    "sha256": "57a5c90e96dfbd6bb6f0911080ee473516465ea00f75a04dd6b11a597722fd59"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-assasination-uvu-review",
+    "filename": "wOmrp9b6QgtHkynD.mov",
+    "archive_sha1": "092477c78cf25b99017ba11433cd029f659aa76e",
+    "use": "stands",
+    "local": "further/v16_0.mp4",
+    "sha256": "8aaba102bac6aaa5ac5751f895ba641e9d92c01cfca2afe63337debb3025e6cd"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-full-debate-session-uvu",
+    "filename": "Charlie Kirk Full Debate Session UVU.ia.mp4",
+    "archive_sha1": "76a0b00e964d381d0be3e2de235d76fca63fec2c",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/CharlieKirkUtah",
+    "filename": "ScreenRecording_09-11-2025 03-00-29_1.MP4",
+    "archive_sha1": "ed84bd39b9509afbe20aa0ea54c6e0c9d7e73bc2",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/CharlieKirkUtah",
+    "filename": "ScreenRecording_09-11-2025 01-38-15_1.MP4",
+    "archive_sha1": "701825fb12242721a5839aa1e13ee60101f17270",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/CharlieKirkUtah",
+    "filename": "ScreenRecording_09-11-2025 01-51-54_1.MP4",
+    "archive_sha1": "33d1c67ecaa3c306b7ca7174336c904329b5b95e",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/CharlieKirkUtah",
+    "filename": "ScreenRecording_09-11-2025 01-52-41_1.MP4",
+    "archive_sha1": "5dc8c3f167a17970836fa8badf037d17e8845324",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/CharlieKirkUtah",
+    "filename": "ScreenRecording_09-11-2025 01-56-56_1.MP4",
+    "archive_sha1": "99819c0ed55e1a63b0f1a42377841a1cde1268c0",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-shooting-utah",
+    "filename": "1VxIZBloa4ny4XpY.mp4",
+    "archive_sha1": "09652e30098a0f305be43182e271f3cfdd29b5aa",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-shooting-utah",
+    "filename": "WZKM0nxMNffqe_Nc.mp4",
+    "archive_sha1": "64d235af042c7de4690a3a3ff3a50340f8b138a1",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-shooting-utah",
+    "filename": "o_bGzgzvubZgQFsa.mp4",
+    "archive_sha1": "603a48a04c89e02a1e28fab89e6b2e6308d19b6d",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-shooting-utah",
+    "filename": "ziV-Fy3LwBHIrlK.mp4",
+    "archive_sha1": "c29998aae1d58757c43def8a465ccb4c20fd1508",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-shooting-utah",
+    "filename": "S1tk0cC2GPUTDuE_.mp4",
+    "archive_sha1": "d60040c4ee0da49c3bed4b493ba0b16c46471066",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/charlie-kirk-shooting-utah",
+    "filename": "TWMate.com-3d34dd2d84780c8456048526c71e4165.mp4",
+    "archive_sha1": "80b0250e987ea0f66a0ad1e403dd121b830882f0",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/ssstwitter.com_1757561089127",
+    "filename": "ssstwitter.com_1757561089127.mp4",
+    "archive_sha1": "f85be5ab52ac4098e86a4c1bb19a10530c6b5f7b",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/im-crying",
+    "filename": "Charlie Kirk Death Angle 2.mp4",
+    "archive_sha1": "8f0d8d69732a98a3aee9f786becbd00a5e0cd26c",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/im-crying",
+    "filename": "IM CRYING.mp4",
+    "archive_sha1": "0e2e3a7559ec4169f5a3dffaf9ea5cae25020b00",
+    "use": "screening"
+  },
+  {
+    "item": "https://archive.org/details/my-movie-8_20250911",
+    "filename": "My Movie 8.mp4",
+    "archive_sha1": "7f79c442ba616b02c69a1ee9be9fe4145170a874",
+    "use": "screening"
+  }
+]

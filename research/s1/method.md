@@ -33,20 +33,24 @@ abruptly, read by eye from per-frame crops and per-frame head-region
 differences, and recorded in `REACTION` in the script: 2.MOV frame 508
 (8.473 s), 16.mp4 frame 185 (6.339 s), 7.mp4 frame 759 (25.306 s). A larger
 backward snap of the head follows 0.2-0.37 s later (`SNAP`: 520, 193, 770);
-V2 of the study used the snap and was 0.2-0.37 s late. Two checks tie the
-three anchors together without relying on any one of them:
+V2 of the study used the snap and was 0.2-0.37 s late. The shared Q&A checks the visual alignment.
 
 - `sync` cross-correlates the clips' 1 ms log-envelopes (high-passed at 2 s)
   over windows of speech and crowd noise that contain no shot. The lag with
   the strongest correlation is used; carrying 7.mp4's anchor across it
   predicts the anchor in 2.MOV within 0.05 s and in 16.mp4 within 0.02 s.
-- The blue-shirt man stands in the right foreground of 2.MOV; the fist he
-  raises at +0.47 to +0.83 s in 7.mp4 appears in 2.MOV at +0.67 to +0.80 s.
+
+**Correction, 17 December 2026.** The proposed second check using a fist in
+two recordings is withdrawn. In a wider crop the fist in 7.mp4 connects to
+the bare foreground arm. The foreground in 2.MOV contains overlapping
+hands and heads. See [the updated comparison](../../docs/s3/index.html#pocket).
 
 `audio` then lists the impulses in each file within 1.5 s before and 1 s
 after the anchor (local maxima of the 1 ms envelope more than four times the
-window's median). The same three impulses sit in the same places relative to the anchor in all
-three files, the first of them 50-70 ms after it at the two cameras nearest Kirk. Which is the muzzle report and which the bullet's crack is not decided.
+window's median). The revised table lists the detected local peaks
+from −0.27 to +0.40 s without assuming they all have the same source across
+cameras. In 2.MOV, a peak at 8.2644 s falls in frame 495. Its onset is
+uncertain. The earlier 50 ms lead claim is withdrawn.
 
 V1 of the study used the loudest transient in each file as t = 0 and checked
 it only against Kirk's microphone hand in 2.MOV. In 2.MOV the loudest
@@ -112,18 +116,13 @@ the same keyframes by 1.09-1.41. The same command draws `k3_fingers_keyframes.jp
 its noise floor until Kirk's hand crosses it at +0.23 s. The pixelation is the
 codec's cycle. It neither shows nor excludes a squeeze of the hidden right hand.
 
-Hand anatomy: the posture description (left side to the camera, arms crossed,
-right hand tucked under the left armpit with fingertips showing) is the brief
-author's reading of the frames at speed and is adopted; the frame analysis,
-from crops about forty pixels wide, could not confirm which hand on its own
-and does not contradict it. The close-up segment (frames 100-140) shows the
-right forearm on top of the fold, consistent with it. After the fold opens, 7.mp4 shows a fist rising to his mouth (+0.47 to
-+0.83 s) and 16.mp4 shows a hand dropping to the front of his hip (+0.70 to
-+0.90 s, frames 206-212), where it stays until the camera drops at +1.2 s. Which
-hand each camera sees is not settled; the author's reading (right hand to the
-pocket) is recorded with the alternative. An earlier claim that 2.MOV showed
-the right arm rising was a misreading of other people's hands on the barrier
-and is withdrawn. Nothing smaller than a hand resolves in either clip.
+The brief described the right hand under the left arm. The hand is partly
+hidden and a squeeze could escape detection. A wider review in December
+2026 traces the rising fist in 7.mp4 #766–784 to a bare foreground arm.
+In 16.mp4 a gap opens by #202, the hands descend by #206, one reaches
+the hip near #212, and they separate again around #227–230. The side view
+is useful beyond #220. A pocket opening or a transferred item cannot be
+followed. See [the additional views](../s4/README.md).
 
 ## 7. What was not done
 

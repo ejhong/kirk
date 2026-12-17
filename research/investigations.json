@@ -1,11 +1,11 @@
 {
   "site": "Kirk Case Studies",
-  "updated": "2026-09-11",
+  "updated": "2026-12-17",
   "investigations": [
     {
       "id": "s1",
       "number": "01",
-      "kind": "Frame-level video analysis · three cameras, one camera original · V3",
+      "kind": "Frame-level video analysis · three cameras, one camera original · V3.3",
       "title": "Two gestures before the shot",
       "question": "Did two men on the security line press something in the seconds before the shot, and try to hide it?",
       "page": "docs/s1/index.html",
@@ -16,8 +16,8 @@
         "inputs/kirkshooting/7.mp4"
       ],
       "pipeline": "pipeline/s1_video.py",
-      "finding": "Zero is the first frame in which Kirk's head and shoulders move abruptly (2.MOV 508, 16.mp4 185, 7.mp4 759), tied across the clips by their shared sound to 0.05 s; a larger head snap follows 0.2-0.37 s later. The plaid-shirt man's right hand leaves the barrier rail 0.30 s before that frame and his index finger is on his left sleeve 0.20 s before it, 50 ms before the first sound reaches that camera; no button, strap or device resolves at 1080p. The blue-shirt man stands with his left side to the camera, arms crossed, right hand tucked under the left armpit with its fingertips showing (the brief author's reading, adopted); those fingertips are unchanged through it apart from a re-pixelation at frame 756 that is an encoder keyframe on the file's fixed 28-frame cycle; Kirk's rising hand covers the fold from +0.23 s; a fist emerges at +0.47 s and rises to his mouth in 7.mp4, while in 16.mp4 a hand drops to the front of his hip at +0.70 to +0.90 s, which the author reads as putting something away; which hand each camera sees is not settled and nothing smaller than a hand resolves. The white-polo man first taken for the sleeve-scratcher is holding a phone.",
-      "limitations": "A hand out of view cannot be shown still. The anchor is a human reading of one frame per clip, checked by audio alignment to about 0.05 s and by a second person's movement. The plaid-shirt man is seen from one camera. No blinded rating was run; purpose is not addressed.",
+      "finding": "The hand rises to the checked sleeve before the selected movement marker. Fingers reach cloth around 2.MOV #493–496. The blue sleeves stay folded through the marker. A background region also sharpens at the #756 image refresh. The fist visible at #773 in 7.mp4 is continuous with a bare foreground arm. In 16.mp4 the arms open by #202, the hands descend to waist height and separate. The white-polo man holds a phone.",
+      "limitations": "Relative timing depends on the visual marker and differs by about 50 ms from a shared-speech alignment. No pressure or pocket entry is resolved. No blinded rating or attribution of motive.",
       "levels": {
         "observable_movement": "yes, catalogued per frame for every hand in view",
         "identifiable_action": "white-polo man: a phone; plaid-shirt man: none resolved (a finger on cloth); blue-shirt man: hand occluded, not observable",
@@ -43,7 +43,17 @@
         {
           "label": "V3.1",
           "date": "2026-09-11",
-          "note": "Fuzziness on the tucked fingers 100 ms before Kirk moves traced to an H.264 keyframe (every 28 frames). Posture described as the brief author reads it (right hand under the left armpit, fingertips showing), the frame analysis being unable to confirm the hand on its own; the emerging hand is the right one and rises to his mouth. Loops carry marks for the finger-on-sleeve frame and the keyframe."
+          "note": "Historical reading, superseded in V3.3. Introduced the keyframe comparison and loop annotations. The old codec and raised-hand labels were incorrect."
+        },
+        {
+          "label": "V3.2",
+          "date": "2026-09-12",
+          "note": "Added comparison of frame sharpness at multiple keyframes. The source scrubber followed."
+        },
+        {
+          "label": "V3.3",
+          "date": "2026-12-17",
+          "note": "Corrected the raised-hand attribution, retired that alignment check and updated the audio peaks and archive codec. Added the side view through #237 in Study 03."
         }
       ]
     },
@@ -59,7 +69,7 @@
         "inputs/astra/Kirk_video_review_GitHub.zip"
       ],
       "package": "research/s2/astra-package",
-      "finding": "Same frames, same observations. The review confirms sleeve contact at frames 487-492 of 2.MOV before Kirk's first movement and unfolding at 199-202 of 16.mp4 after it, resolves no control or object, and finds the folded posture 21 s earlier. Its zero in each file is within a few frames of study 01 V3's; study 01's first two versions disputed it and were wrong.",
+      "finding": "The review brackets sleeve contact at frames 487-492 of 2.MOV before Kirk's first movement and unfolding at 199-202 of 16.mp4 after it, resolves no control or object, and finds the folded posture 21 s earlier. Its zero in each file is within a few frames of study 01 V3's; study 01's first two versions disputed it and were wrong.",
       "limitations": "Frame brackets chosen by the reviewing model, no audio reference, no blinded rating. Reproduced in the review's own words; the editor's note was rewritten with study 01 V2 and the earlier note withdrawn.",
       "status": "published",
       "versions": [
@@ -70,6 +80,75 @@
         }
       ],
       "reviewer": "ChatGPT Astra"
+    },
+    {
+      "id": "s3",
+      "number": "03",
+      "kind": "Multiple camera views and timing checks",
+      "title": "Where do the hands go?",
+      "question": "Do two presses coincide, and does anything enter a pocket?",
+      "page": "docs/s3/index.html",
+      "inputs": [
+        "inputs/kirkshooting/SHA256SUMS",
+        "research/s3/sources.json",
+        "research/s4/sources.json"
+      ],
+      "pipeline": "pipeline/s3_media.py",
+      "finding": "Sleeve contact overlaps a change in sharpness under the blue arm. The fist is on a foreground arm. The hands descend toward the waist and separate. An earlier recording shows a bag movement and a separate interaction between hands.",
+      "limitations": "An arm covers the palm. A hand covers the hip. Neither a press nor the passage of an identifiable item into a pocket is visible.",
+      "status": "published",
+      "versions": [
+        {
+          "label": "1.0",
+          "date": "2026-12-17",
+          "note": "First public review."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "number": "04",
+      "kind": "Recorded sound and speaker attribution",
+      "title": "Voices by the stage",
+      "question": "Can voices be assigned to people at the canopy or barrier?",
+      "page": "docs/s4/index.html",
+      "inputs": [
+        "research/s4/sources.json",
+        "research/s3/sources.json"
+      ],
+      "pipeline": "pipeline/s3_media.py",
+      "finding": "A man reaches toward the camera. After a pan the camera is absent from the mount. A near voice reports someone else’s words. A later instruction to leave and a reply are audible.",
+      "limitations": "About ten seconds off the mount. Faces turn or are blocked. Speaker identity, jobs, final removal and any card transfer remain unverified.",
+      "status": "published",
+      "versions": [
+        {
+          "label": "1.0",
+          "date": "2026-12-17",
+          "note": "First public review."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "number": "05",
+      "kind": "Comparison with original broadcast sound",
+      "title": "The envelope footage",
+      "question": "Can a private sentence be read from the funeral footage?",
+      "page": "docs/s5/index.html",
+      "inputs": [
+        "research/s3/sources.json"
+      ],
+      "pipeline": "pipeline/s3_media.py",
+      "finding": "The broadcast carries group singing as the pages rise. In ten-choice audio matching the lectern sample scored 10/10, the first outdoor minute 0/10 and the next minute 1/9 with fixed delay.",
+      "limitations": "Flag and sailor obstruct the family view. The checks test timing. No words were decoded by the algorithm.",
+      "status": "published",
+      "versions": [
+        {
+          "label": "1.0",
+          "date": "2026-12-17",
+          "note": "First public review."
+        }
+      ]
     }
   ]
 }

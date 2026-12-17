@@ -1,0 +1,65 @@
+[
+  {
+    "file": "3.mp4",
+    "url": "https://archive.org/download/kirkshooting/3.mp4",
+    "sha256": "18a9fadc9769552b10354584757f07a653d1cdf35e5ca7372d9d91b024ac8bab",
+    "use": "screening"
+  },
+  {
+    "file": "5.mp4",
+    "url": "https://archive.org/download/kirkshooting/5.mp4",
+    "sha256": "0178e5af51b0e610338a88e58bb58a879363ed90cec17783b20a67c1f717db65",
+    "use": "screening"
+  },
+  {
+    "file": "6.mp4",
+    "url": "https://archive.org/download/kirkshooting/6.mp4",
+    "sha256": "653c1f7b407c8746acdd6b81ff28c64a43579d702e669f71942d20cdd2a753e6",
+    "use": "detailed"
+  },
+  {
+    "file": "8.mp4",
+    "url": "https://archive.org/download/kirkshooting/8.mp4",
+    "sha256": "1e7cb74608955de230f316ce0c2b72a02dcfa589aaf33cfcbbab5385cf0f5c80",
+    "use": "screening"
+  },
+  {
+    "file": "13.mp4",
+    "url": "https://archive.org/download/kirkshooting/13.mp4",
+    "sha256": "6ef10de8a9b27e0fc6e61040c9e663f107d6f8d218798375bebd6f4ff58fe11b",
+    "use": "screening"
+  },
+  {
+    "file": "15 (at the very end).mp4",
+    "url": "https://archive.org/download/kirkshooting/15%20(at%20the%20very%20end).mp4",
+    "sha256": "c550011d67f510d2d15c51c4a0e97232c0dd2bc96528ab3fd3d81eb1a641e8b8",
+    "use": "detailed"
+  },
+  {
+    "file": "18.mp4",
+    "url": "https://archive.org/download/kirkshooting/18.mp4",
+    "sha256": "2436bf9385ff08a98ed416c09959171f0773118539fa380c33be23c7f3e56f7d",
+    "use": "detailed"
+  },
+  {
+    "file": "cspan5085.mp4",
+    "url": "https://www.youtube.com/watch?v=i3savm28aS8",
+    "extract_start": 5082.666666666667,
+    "sha256": "f482c71836f722cc6a32e91d382e41704633b44123135b8c11849a3587ae0d17",
+    "use": "local extract"
+  },
+  {
+    "file": "cspan8095.mp4",
+    "url": "https://www.youtube.com/watch?v=i3savm28aS8",
+    "extract_start": 8090.133333333333,
+    "sha256": "28f032137d0db5e43d5e61f40cd4ade46354597bfd3a122d427fa9580a7e1fca",
+    "use": "local extract"
+  },
+  {
+    "file": "cuts131.mp4",
+    "url": "https://www.youtube.com/watch?v=tv-_007OyDA",
+    "extract_start": 128.128,
+    "sha256": "faf08c7607390348ae21bb4a80be675ba93d33a89728857bbdcd6897d02028ee",
+    "use": "local extract"
+  }
+]

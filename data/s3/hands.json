@@ -1,0 +1,132 @@
+{
+  "anchors_s": {
+    "plaid": 8.473333,
+    "blue": 25.306667,
+    "side": 6.338911
+  },
+  "codec": {
+    "plaid": "hevc",
+    "blue": "hevc",
+    "side": "h264"
+  },
+  "archive_6": [
+    {
+      "start": 18.5,
+      "end": 22,
+      "offset_s": -18.165,
+      "r": 0.5663
+    },
+    {
+      "start": 22,
+      "end": 25.1,
+      "offset_s": -18.155,
+      "r": 0.6193
+    }
+  ],
+  "archive_18": [
+    {
+      "start": 2,
+      "end": 8,
+      "offset_s": 30.735,
+      "r": 0.7924
+    },
+    {
+      "start": 10,
+      "end": 17,
+      "offset_s": 30.735,
+      "r": 0.4509
+    },
+    {
+      "start": 18,
+      "end": 22,
+      "offset_s": 30.735,
+      "r": 0.8034
+    },
+    {
+      "start": 21,
+      "end": 25.1,
+      "offset_s": 30.735,
+      "r": 0.732
+    }
+  ],
+  "keyframes": [
+    {
+      "frame": 588,
+      "keyframe": 1,
+      "tight": 143.1,
+      "tight_ratio": 1.931,
+      "broad": 722.6,
+      "broad_ratio": 1.492,
+      "background": 2258.4,
+      "background_ratio": 1.271
+    },
+    {
+      "frame": 616,
+      "keyframe": 1,
+      "tight": 159.3,
+      "tight_ratio": 0.504,
+      "broad": 619.4,
+      "broad_ratio": 1.263,
+      "background": 2466.9,
+      "background_ratio": 1.295
+    },
+    {
+      "frame": 644,
+      "keyframe": 1,
+      "tight": 19.8,
+      "tight_ratio": 0.505,
+      "broad": 567.0,
+      "broad_ratio": 1.095,
+      "background": 2827.2,
+      "background_ratio": 1.191
+    },
+    {
+      "frame": 672,
+      "keyframe": 1,
+      "tight": 186.1,
+      "tight_ratio": 1.776,
+      "broad": 1033.1,
+      "broad_ratio": 1.518,
+      "background": 1609.4,
+      "background_ratio": 1.086
+    },
+    {
+      "frame": 700,
+      "keyframe": 1,
+      "tight": 1659.6,
+      "tight_ratio": 1.588,
+      "broad": 1402.9,
+      "broad_ratio": 1.131,
+      "background": 1041.9,
+      "background_ratio": 1.402
+    },
+    {
+      "frame": 728,
+      "keyframe": 1,
+      "tight": 130.9,
+      "tight_ratio": 1.264,
+      "broad": 960.9,
+      "broad_ratio": 1.308,
+      "background": 1374.4,
+      "background_ratio": 1.249
+    },
+    {
+      "frame": 756,
+      "keyframe": 1,
+      "tight": 129.3,
+      "tight_ratio": 1.437,
+      "broad": 1050.3,
+      "broad_ratio": 1.445,
+      "background": 1717.5,
+      "background_ratio": 1.368,
+      "fold_dx": 0,
+      "fold_dy": -1,
+      "fold_corr": 0.9325,
+      "edge_dx": 0,
+      "edge_dy": -1,
+      "edge_corr": 0.9442,
+      "relative_dx": 0,
+      "relative_dy": 0
+    }
+  ]
+}

@@ -597,7 +597,7 @@ def audio_context():
     ax.fill_between(t, 0, e, color=STEEL, lw=0)
     marks = [(P[385], "loud crowd burst\n6.42 s · frame 385 (V1's mistaken zero)", INK_SOFT), (P[490], "plaid man's right hand\nrises · frame 490", "#8a4b3a"),
              (P[496], "hand on the left\nsleeve · frame 496", "#8a4b3a"), (P[520], "Kirk's head snaps\nback · frame 520", INDIGO),
-             (P[548], "blue-shirt man's fist\nrises (foreground) · frame 548", INK)]
+             (P[548], "foreground overlap\nframe 548", INK)]
     for i, (tt, lab, col) in enumerate(marks):
         ax.axvline(tt, color=col, ls="--" if i == 0 else ":", lw=1)
         ax.text(tt + 0.03, e.max() * (0.95 - 0.16 * (i % 3)), lab, fontsize=7.5, color=col, va="top")
@@ -650,7 +650,7 @@ GIFS = [
     ("k3blue.gif", "k3", "k3blue", 730, 812, 1, (-10, -20, 80, 120), "B · blue shirt, stabilised",
      (1000, 540, 1130, 700), 778, 8, [
          (730, "arms folded, right hand under the left arm"), (759, "Kirk's head turns abruptly"),
-         (766, "Kirk's hand rises in front of the fold"), (770, "Kirk's head snaps back"), (773, "right hand emerges as a fist"), (790, "turns toward Kirk")]),
+         (766, "Kirk's hand rises in front of the fold"), (770, "Kirk's head snaps back"), (773, "bare forearm crosses in front"), (790, "turns toward Kirk")]),
     ("k2blue.gif", "k2", "k2blue", 150, 226, 1, (-30, -25, 140, 175), "B · blue shirt, stabilised",
      (430, 520, 560, 660), None, 8, [
          (150, "arms folded, seen from behind"), (185, "Kirk's head turns abruptly"), (193, "Kirk's head snaps back"),
